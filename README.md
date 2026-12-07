@@ -101,15 +101,6 @@ The sidebar field is then filled in automatically. Never commit your `.env` file
 - **`model_not_found` (404) error:** Groq retires models often. Pick a current one from https://console.groq.com/docs/models and update the model list in `app.py`
 - **`No module named streamlit`:** activate your virtual environment, then use `python -m streamlit run app.py`
 
-## 🔒 Security
-
-Do not upload your API key or `.env` file to GitHub. Your `.gitignore` should contain:
-
-```
-.env
-venv/
-__pycache__/
-*.pyc
 ```
 
 ## ⚠️ Limitations
