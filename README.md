@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔎 LangChain Search Engine Chatbot
+# 🔎  Search Engine Chatbot
 
 **A Streamlit chatbot that answers questions by searching the web, Wikipedia and Arxiv. A LangChain ReAct agent powered by an LLM on Groq picks the right tool and shows its thoughts and actions live in the chat.**
 
